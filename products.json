@@ -1,0 +1,584 @@
+[
+  {
+    "name": "Synadentix",
+    "label": "",
+    "link": "",
+    "image_url": "https://vitalcarepath.com/assets/synadentix-hero.webp"
+  },
+  {
+    "name": "ProDentim",
+    "label": "",
+    "link": "",
+    "image_url": "https://vitalcarepath.com/assets/prodentim-hero.webp"
+  },
+  {
+    "name": "DentaVive",
+    "label": "",
+    "link": "",
+    "image_url": "https://vitalcarepath.com/assets/dentavive-hero.webp"
+  },
+  {
+    "name": "DentaSmile Pro",
+    "label": "Oral Health",
+    "link": "https://0f753kdcj6gm40c7j7wp-as1qo.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/dentasmile-pro-hero.webp"
+  },
+  {
+    "name": "DentaBiome",
+    "label": "",
+    "link": "",
+    "image_url": "https://vitalcarepath.com/assets/dentabiome-hero.webp"
+  },
+  {
+    "name": "ProvaDent",
+    "label": "",
+    "link": "",
+    "image_url": "https://vitalcarepath.com/assets/provadent-hero.webp"
+  },
+  {
+    "name": "Ikaria Juice",
+    "label": "Weight Management",
+    "link": "https://143cecdqb6gngu96q43ak90w12.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/ikaria-juice-hero.webp"
+  },
+  {
+    "name": "Trimology",
+    "label": "Weight Management",
+    "link": "https://1fe05knppc8ohx8rz4wizbul1b.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/trimology-hero.webp"
+  },
+  {
+    "name": "LeanBiome",
+    "label": "Weight Management",
+    "link": "https://e133cqgqneaya22itwpxw9y38i.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/leanbiome-hero.webp"
+  },
+  {
+    "name": "Java Burn",
+    "label": "Weight Management",
+    "link": "https://e2ba2cmhh6hrdxa8ejj-3lxwcy.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/java-burn-hero.webp"
+  },
+  {
+    "name": "KEYSLIM DROPS",
+    "label": "Weight Management",
+    "link": "https://85259fiofgexb1eiskvcjg6t6b.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/keyslim-drops-hero.webp"
+  },
+  {
+    "name": "CelluCare",
+    "label": "Blood Sugar Support",
+    "link": "https://9d3e8efjg88n9s3anbrgp6y9ce.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/cellucare-hero.webp"
+  },
+  {
+    "name": "SugarMute",
+    "label": "Blood Sugar Support",
+    "link": "https://c7b0cinlj5e-i-6nv7ofwg776b.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/sugarmute-hero.webp"
+  },
+  {
+    "name": "Gluco6",
+    "label": "Blood Sugar Support",
+    "link": "https://33ea0jcql17x866comr8eobx56.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/gluco6-hero.webp"
+  },
+  {
+    "name": "GlucoBerry",
+    "label": "Blood Sugar Support",
+    "link": "https://62afahpflbar8587ypidoa5nbf.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/glucoberry-hero.webp"
+  },
+  {
+    "name": "Sugar Defender",
+    "label": "Blood Sugar Support",
+    "link": "https://f8a4dffmm98zh11g2dgnl9tq46.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/sugar-defender-hero.webp"
+  },
+  {
+    "name": "Spartamax",
+    "label": "",
+    "link": "",
+    "image_url": "https://vitalcarepath.com/assets/spartamax-hero.webp"
+  },
+  {
+    "name": "Phytomem One",
+    "label": "Brain & Cognitive Health",
+    "link": "https://202acmqll88tf22jiw7l-3yua2.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/phytomem-one-hero.webp"
+  },
+  {
+    "name": "ErecPrime",
+    "label": "",
+    "link": "",
+    "image_url": "https://vitalcarepath.com/assets/erecprime-hero.webp"
+  },
+  {
+    "name": "TitanFlow",
+    "label": "Prostate Health",
+    "link": "https://6780bjqcif7s55cquef7t8sm21.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/titanflow-hero.webp"
+  },
+  {
+    "name": "ProstaVive",
+    "label": "Prostate Health",
+    "link": "https://507c8dhlneizfybc-g44294m03.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/prostavive-hero.webp"
+  },
+  {
+    "name": "BellyFlush",
+    "label": "Digestive Health",
+    "link": "https://59d16ofcd26p7u70ugonmeasae.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/bellyflush-hero.webp"
+  },
+  {
+    "name": "Gut Vita",
+    "label": "Digestive Health",
+    "link": "https://91a0aflpk3dmbz16ynx2v18x2z.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/gut-vita-hero.webp"
+  },
+  {
+    "name": "Cardio Shield",
+    "label": "Heart Health",
+    "link": "https://c1b24dgfe37lev2afeha2mugtk.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/cardio-shield-hero.webp"
+  },
+  {
+    "name": "VenoPlus 8",
+    "label": "Circulation Support",
+    "link": "https://c4d18dmim6cq3tdkfmsaqg6xb5.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/venoplus-8-hero.webp"
+  },
+  {
+    "name": "Cholibrium",
+    "label": "Cholesterol Support",
+    "link": "https://c9e5bldmf1fq751zuargnnos-8.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/cholibrium-hero.webp"
+  },
+  {
+    "name": "Neuro-Thrive",
+    "label": "Brain & Cognitive Health",
+    "link": "https://0f621nodi7ap4-5lmiskyc4d0a.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/neuro-thrive-hero.webp"
+  },
+  {
+    "name": "Pineal Guardian",
+    "label": "Brain & Cognitive Health",
+    "link": "https://de224ibng9g-3wblimql8eqx3c.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/pineal-guardian-hero.webp"
+  },
+  {
+    "name": "NeuroPrime",
+    "label": "Brain & Cognitive Health",
+    "link": "https://436d4cdfe65ocyb7prtf4nrbs6.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/neuroprime-hero.webp"
+  },
+  {
+    "name": "kerafirm",
+    "label": "",
+    "link": "",
+    "image_url": "https://vitalcarepath.com/assets/kerafirm-hero.webp"
+  },
+  {
+    "name": "Zeneara",
+    "label": "Hearing & Ear Health",
+    "link": "https://d8e76ofhd68ze-cvsk744v9q4m.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/zeneara-hero.webp"
+  },
+  {
+    "name": "Quietum Plus",
+    "label": "Hearing & Ear Health",
+    "link": "https://6263fmlbm4infu1kwcsryd2q8k.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/quietum-plus-hero.webp"
+  },
+  {
+    "name": "Audifort",
+    "label": "Hearing & Ear Health",
+    "link": "https://1ff7celqp65x8063x-x6zfyn3p.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/audifort-hero.webp"
+  },
+  {
+    "name": "ZenCortex",
+    "label": "Hearing & Ear Health",
+    "link": "https://9e162oeqdegtix5tg9qc2fjo5d.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/zencortex-hero.webp"
+  },
+  {
+    "name": "Joint Genesis",
+    "label": "Joint Health",
+    "link": "https://703e4odjo19z634b17qqj72q3d.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/joint-genesis-hero.webp"
+  },
+  {
+    "name": "Joint Glide",
+    "label": "",
+    "link": "",
+    "image_url": "https://vitalcarepath.com/assets/joint-glide-hero.webp"
+  },
+  {
+    "name": "iGenics",
+    "label": "",
+    "link": "",
+    "image_url": "https://vitalcarepath.com/assets/igenics-hero.webp"
+  },
+  {
+    "name": "SleepReviv",
+    "label": "",
+    "link": "",
+    "image_url": ""
+  },
+  {
+    "name": "Breathe",
+    "label": "Respiratory Health",
+    "link": "https://d4dbcdjnd68m9uccs8xbu2use8.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/breathe-hero.webp"
+  },
+  {
+    "name": "LivPure",
+    "label": "",
+    "link": "",
+    "image_url": "https://vitalcarepath.com/assets/livpure-hero.webp"
+  },
+  {
+    "name": "Cooch Ball Menopause Program",
+    "label": "Menopause Support",
+    "link": "https://935dcelkjaeyfzebgbykhr0cei.hop.clickbank.net",
+    "image_url": ""
+  },
+  {
+    "name": "Nagano Lean Body Tonic",
+    "label": "Weight Management",
+    "link": "https://5708dekdk78qe15jnfvfn46k3d.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/naganoleanbodytonic.webp"
+  },
+  {
+    "name": "Tea Burn",
+    "label": "Weight Management",
+    "link": "https://b35d5hecp48o3u2gk9mh6k4kc9.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/teaburn.webp"
+  },
+  {
+    "name": "Sumatra Slim Belly Tonic",
+    "label": "Weight Management",
+    "link": "https://7a579qjicggv7026lm08j7cpaz.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/sumatra-slim-belly-tonic-hero.webp"
+  },
+  {
+    "name": "GlucoTrust",
+    "label": "Blood Sugar Support",
+    "link": "https://8d7e0edhqgcof68e6j3r29hl5x.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/glucotrust.webp"
+  },
+  {
+    "name": "Visiflora",
+    "label": "",
+    "link": "",
+    "image_url": "https://vitalcarepath.com/assets/visiflora-hero.webp"
+  },
+  {
+    "name": "Vision 20",
+    "label": "",
+    "link": "",
+    "image_url": "https://vitalcarepath.com/assets/vision-20-hero.webp"
+  },
+  {
+    "name": "NeuroPure",
+    "label": "",
+    "link": "",
+    "image_url": "https://vitalcarepath.com/assets/neuropure-hero.webp"
+  },
+  {
+    "name": "NerveRevive 360",
+    "label": "Nerve Health",
+    "link": "https://a901clinlfiv90fiqa3z3mfsbd.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/nerverevive-360-hero.webp"
+  },
+  {
+    "name": "Nerve Armor Provides",
+    "label": "Nerve Health",
+    "link": "https://67ca5hlgo56u4s17lj79liwj4j.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/nerve-armor-provides-hero.webp"
+  },
+  {
+    "name": "NeuroQuiet",
+    "label": "Hearing Health",
+    "link": "https://1cf8fhkhhf7wcs7isk5ms0hzhx.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/neuroquiet-hero.webp"
+  },
+  {
+    "name": "SonoVive",
+    "label": "",
+    "link": "",
+    "image_url": "https://vitalcarepath.com/assets/sonovive-hero.webp"
+  },
+  {
+    "name": "JointVive",
+    "label": "",
+    "link": "",
+    "image_url": "https://vitalcarepath.com/assets/jointvive-hero.webp"
+  },
+  {
+    "name": "Arctic Blast",
+    "label": "Joint Health",
+    "link": "https://977d8pcgj94uet3yy814l79q0s.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/arctic-blast-hero.webp"
+  },
+  {
+    "name": "Steel Flow Pro",
+    "label": "Prostate Health",
+    "link": "https://b5870lnbm9c-c28r13n6lh2i2f.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/steel-flow-pro-hero.webp"
+  },
+  {
+    "name": "GORILLA FLOW",
+    "label": "Prostate Health",
+    "link": "https://c9c65jdkib6uiu22uoy5-7lfxa.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/gorilla-flow-hero.webp"
+  },
+  {
+    "name": "Fluxactive Complete",
+    "label": "Prostate Health",
+    "link": "https://2107dpigm24mev44mo1xjennf6.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/fluxactive-complete-hero.webp"
+  },
+  {
+    "name": "Tupi Tea",
+    "label": "",
+    "link": "",
+    "image_url": "https://vitalcarepath.com/assets/tupi-tea-hero.webp"
+  },
+  {
+    "name": "Synevra UltraLift",
+    "label": "Skin Health",
+    "link": "https://3b7f3qchjfcsez7ld7ouu01pcy.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/synevra-ultralift-hero.webp"
+  },
+  {
+    "name": "FoliPrime",
+    "label": "",
+    "link": "",
+    "image_url": "https://vitalcarepath.com/assets/foliprime-hero.webp"
+  },
+  {
+    "name": "NeuroVera",
+    "label": "",
+    "link": "",
+    "image_url": "https://vitalcarepath.com/assets/neurovera-hero.webp"
+  },
+  {
+    "name": "All Day Slimming Tea",
+    "label": "Weight Management",
+    "link": "https://32e8fnlpg46l6-96u85akhyk8s.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/all-day-slimming-tea-hero.webp"
+  },
+  {
+    "name": "NEW Pineal XT Platinum",
+    "label": "General Wellness",
+    "link": "https://1a3a6qlqc6hpftbc6qr9ep7x3i.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/new-pineal-xt-platinum-hero.webp"
+  },
+  {
+    "name": "NeuroZoom",
+    "label": "",
+    "link": "",
+    "image_url": "https://vitalcarepath.com/assets/neurozoom-hero.webp"
+  },
+  {
+    "name": "Awaken XT",
+    "label": "",
+    "link": "",
+    "image_url": "https://vitalcarepath.com/assets/awaken-xt-hero.webp"
+  },
+  {
+    "name": "Whispeara",
+    "label": "",
+    "link": "",
+    "image_url": "https://vitalcarepath.com/assets/whispeara-hero.webp"
+  },
+  {
+    "name": "TheyaVue",
+    "label": "",
+    "link": "",
+    "image_url": "https://vitalcarepath.com/assets/theyavue-hero.webp"
+  },
+  {
+    "name": "Gluconite",
+    "label": "Blood Sugar Support",
+    "link": "https://16350fiejg9o8ya3xescy9-z9e.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/gluconite-hero.webp"
+  },
+  {
+    "name": "RegenVive",
+    "label": "Blood Sugar Support",
+    "link": "https://1529bijej6bme14df2pc3cy-de.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/regenvive-hero.webp"
+  },
+  {
+    "name": "GlycoMute",
+    "label": "Blood Sugar Support",
+    "link": "https://8dd52pmob5d-4-c1xniknr7284.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/glycomute-hero.webp"
+  },
+  {
+    "name": "GlucoTonic",
+    "label": "Blood Sugar Support",
+    "link": "https://b8144idqgf6w4y53qmqh8e0cht.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/glucotonic-hero.webp"
+  },
+  {
+    "name": "EndoPeak",
+    "label": "",
+    "link": "",
+    "image_url": "https://vitalcarepath.com/assets/endopeak-hero.webp"
+  },
+  {
+    "name": "Magnesium Breakthrough",
+    "label": "Relaxation & Sleep",
+    "link": "https://749bfnfqjeewg19lj2u4jc2u7y.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/magnesium-breakthrough-hero.webp"
+  },
+  {
+    "name": "Bridport Health Liver Support",
+    "label": "Liver Health",
+    "link": "https://dc368rhode7z4tewuchcvixo79.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/bridport-health-liver-support-hero.webp"
+  },
+  {
+    "name": "Pulmo Balance",
+    "label": "Respiratory Health",
+    "link": "https://45369fpnl57o51bm39tfk7x924.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/pulmo-balance-hero.webp"
+  },
+  {
+    "name": "Joint N-11",
+    "label": "",
+    "link": "",
+    "image_url": "https://vitalcarepath.com/assets/joint-n-11-hero.webp"
+  },
+  {
+    "name": "Collagen Refresh",
+    "label": "Skin Wellness",
+    "link": "https://30637ioogb9x5s30zdrcphjkfk.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/collagen-refresh-hero.webp"
+  },
+  {
+    "name": "The Smoothie Diet",
+    "label": "Healthy Diet",
+    "link": "https://33673gbnl1gub2aetiwlm8n85v.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/the-smoothie-diet-hero.webp"
+  },
+  {
+    "name": "The Genius Wave",
+    "label": "Mental Wellness",
+    "link": "https://09a4cnpef86va49lmbs6w77d91.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/the-genius-wave-hero.webp"
+  },
+  {
+    "name": "Venus Factor",
+    "label": "Women's Fitness",
+    "link": "https://fc69fiponcay403osmxm9s7w2i.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/venus-factor-hero.webp"
+  },
+  {
+    "name": "Unlock Your Glutes",
+    "label": "Mobility",
+    "link": "https://1f64bpdeic6-f-0bd30hz2-m7y.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/unlock-your-glutes-hero.webp"
+  },
+  {
+    "name": "Metabolic Stretching",
+    "label": "Flexibility",
+    "link": "https://c880aqihl9iwaxdgpfym3b4ylo.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/metabolic-stretching-hero.webp"
+  },
+  {
+    "name": "The Complete Plant Based Recipe Cookbook",
+    "label": "Plant-Based Nutrition",
+    "link": "https://5fd03cfhbgaoht3on20lh6ak6e.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/the-complete-plant-based-recipe-cookbook-hero.webp"
+  },
+  {
+    "name": "Eat Stop Eat",
+    "label": "Intermittent Fasting",
+    "link": "https://d01e4lneed9xbw70ih3kybm3xl.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/eat-stop-eat-hero.webp"
+  },
+  {
+    "name": "Old School New Body",
+    "label": "Senior Fitness",
+    "link": "https://ac090gocg17of43h7cmr5yek3n.hop.clickbank.net",
+    "image_url": ""
+  },
+  {
+    "name": "Turbulence Training",
+    "label": "Exercise & Fitness",
+    "link": "https://f0856qojd58zh0an7ghsv6o0g2.hop.clickbank.net",
+    "image_url": ""
+  },
+  {
+    "name": "Critical Bench",
+    "label": "Strength Training",
+    "link": "https://14c20ngld97o72e5-3ufp2roe4.hop.clickbank.net",
+    "image_url": ""
+  },
+  {
+    "name": "Anabolic Cooking",
+    "label": "Sports Nutrition",
+    "link": "https://f86d5fcnn5fz65b83zr8n8sw0j.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/anabolic-cooking-recipes.webp"
+  },
+  {
+    "name": "Metabolic Cooking",
+    "label": "Healthy Cooking",
+    "link": "https://84610ekoi4az5ue-mfshp7sjh3.hop.clickbank.net",
+    "image_url": ""
+  },
+  {
+    "name": "The Mediterranean Diet Cookbook",
+    "label": "Mediterranean Diet",
+    "link": "https://0903cogmmdb-96desyxnspxm1n.hop.clickbank.net",
+    "image_url": ""
+  },
+  {
+    "name": "Unique Lucid Dreaming",
+    "label": "Cognitive Wellness",
+    "link": "https://82c4cflkof4ues1xtfq5ofju1f.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/unique-lucid-dreaming-hero.webp"
+  },
+  {
+    "name": "Texas SuperFood",
+    "label": "Superfoods",
+    "link": "https://6e67akcjlafoez6ayl1nladx6m.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/texas-superfood-hero.webp"
+  },
+  {
+    "name": "Nerve Fresh",
+    "label": "",
+    "link": "",
+    "image_url": "https://vitalcarepath.com/assets/nerve-fresh.webp"
+  },
+  {
+    "name": "Okinawa Flat Belly Tonic",
+    "label": "Weight Management",
+    "link": "https://75015rqff84p43fbqnu8wyev47.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/okinawaflatbellytonic.webp"
+  },
+  {
+    "name": "Top Gut / Digestive Health Offer",
+    "label": "Unverified category",
+    "link": "https://ce5d9lqcpdi-527nmm149kekfu.hop.clickbank.net",
+    "image_url": ""
+  },
+  {
+    "name": "Blackout Protocol",
+    "label": "Unverified category",
+    "link": "https://30174efdm2apezd4r2eixfwfek.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/blackout-protocol-hero.webp"
+  },
+  {
+    "name": "Total Money Magnetism",
+    "label": "Unverified category",
+    "link": "https://9bdfdpojf19t519i1qp80ivu44.hop.clickbank.net",
+    "image_url": "https://vitalcarepath.com/assets/total-money-magnetism-hero.webp"
+  }
+]
