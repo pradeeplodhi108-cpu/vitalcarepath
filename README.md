@@ -10,3 +10,5 @@ wale folder se jodne ke baad hi live hoga (branch main, build
 python3 build_site.py, output public). Usse pehle live mat karo.
 
 Build: python3 build_site.py ; output: public
+
+2 Jan 2027 queue release check.
